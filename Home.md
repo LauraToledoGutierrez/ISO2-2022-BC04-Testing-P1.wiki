@@ -33,12 +33,17 @@ Tras los test de coberturas realizados se alcanza una cobertura de un 68% en Mis
 
 <br>
 <p align="center">
- <img src="https://i.imgur.com/BexRVt4.png" width="964" height="173">
+ <img src="https://i.imgur.com/NgykliD.png" width="968" height="168">
 </p>
 
 <br>
 <p align="center">
- <img src="https://i.imgur.com/Wbxyaj2.png" width="861" height="326">
+ <img src="https://i.imgur.com/nOd464g.png" width="912" height="177">
+</p>
+
+<br>
+<p align="center">
+ <img src="https://i.imgur.com/bIxhXb2.png" width="874" height="322">
 </p>
 
 
