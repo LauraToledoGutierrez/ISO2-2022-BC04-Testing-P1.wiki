@@ -19,12 +19,12 @@ Durante las pruebas unitarias realizadas se ha obtenido una cobertura de un 88.2
 Se han realizado un total de 11 test obteniendo un Success Rate de un 100%, a continuación se muestran los diferentes métodos que se han usado para alcanzar dicha cobertura.
 
 <p align="center">
- <img src="https://i.imgur.com/vXwpnlR.png" width="2000" height="757">
+ <img src="https://i.imgur.com/vQtTiT6.png" width="1696" height="618">
 </p>
 
 <br>
 <p align="center">
- <img src="https://i.imgur.com/GBIWjH1.png" width="1701" height="740">
+ <img src="https://i.imgur.com/XV3VWf7.png" width="1704" height="736">
 </p>
 
 ***
