@@ -29,7 +29,7 @@ Se han realizado un total de 11 test obteniendo un Success Rate de un 100%, a co
 
 ***
 ## JaCoCo
-Tras los test de coberturas realizados se alcanza una cobertura de un 68% en Missed Instructions y un 61% Missed Branches, prácticamente todos los métodos de test alcanzan el 100%.
+Tras los test de coberturas realizados se alcanza una cobertura de un 73% en Missed Instructions y un 66% Missed Branches, prácticamente todos los métodos de test alcanzan el 100%.
 
 <br>
 <p align="center">
