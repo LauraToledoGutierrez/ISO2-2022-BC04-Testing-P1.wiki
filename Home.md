@@ -4,12 +4,12 @@
 Durante las pruebas unitarias realizadas se ha obtenido una cobertura de un 88.2% en la clase `Fecha.java` para ello se han codificado pruebas sobre los métodos usando AssertTrue, AssertFail y AssertEquals.
 
 <p align="center">
- <img src="https://i.imgur.com/jw85p9e.png" width="355" height="363">
+ <img src="https://i.imgur.com/DvoBG12.png" width="357" height="361">
 </p>
 
 <br>
 <p align="center">
- <img src="https://i.imgur.com/jPyV3id.png" width="933" height="635">
+ <img src="https://i.imgur.com/PLr0ZZO.png" width="898" height="613">
 </p>
 
 <br>
