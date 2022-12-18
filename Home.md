@@ -9,7 +9,7 @@ Durante las pruebas unitarias realizadas se ha obtenido una cobertura de un 88.2
 
 <br>
 <p align="center">
- <img src="https://i.imgur.com/PLr0ZZO.png" width="898" height="613">
+ <img src="https://i.imgur.com/4UXyGP4.png" width="902" height="617">
 </p>
 
 <br>
