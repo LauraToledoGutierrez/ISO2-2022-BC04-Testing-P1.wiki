@@ -1,6 +1,7 @@
 # ISO2-2022-BC04-Testing-P1
 
 ## Análisis código en Software Eclipse
+Durante las pruebas unitarias realizadas se ha obtenido una cobertura de un 88.2% en la clase `Fecha.java` para ello se han codificado pruebas sobre los métodos usando AssertTrue, AssertFail y AssertEquals.
 
 <p align="center">
  <img src="https://i.imgur.com/jw85p9e.png" width="355" height="363">
@@ -14,6 +15,8 @@
 <br>
 
 ***
+## Surefire Report 
+Se han realizado un total de 11 test obteniendo un Success Rate de un 100%, a continuación se muestran los diferentes métodos que se han usado para alcanzar dicha cobertura. 
 
 <p align="center">
  <img src="https://i.imgur.com/vXwpnlR.png" width="1903" height="757">
@@ -25,6 +28,9 @@
 </p>
 
 ***
+
+## JaCoCo
+
 
 <br>
 <p align="center">
