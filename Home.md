@@ -1,7 +1,7 @@
 # ISO2-2022-BC04-Testing-P1
 
 ## Análisis código en Software Eclipse
-Durante las pruebas unitarias realizadas se ha obtenido una cobertura de un 88.2% en la clase `Fecha.java` para ello se han codificado pruebas sobre los métodos usando AssertTrue, AssertFail y AssertEquals.
+Durante las pruebas unitarias realizadas se ha obtenido una cobertura de un 93.5% en la clase `Fecha.java` para ello se han codificado pruebas sobre los métodos usando AssertTrue, AssertFail y AssertEquals.
 
 <p align="center">
  <img src="https://i.imgur.com/DvoBG12.png" width="357" height="361">
