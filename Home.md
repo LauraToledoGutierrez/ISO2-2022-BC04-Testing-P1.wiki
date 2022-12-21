@@ -49,4 +49,19 @@ Tras los test de coberturas realizados se alcanza una cobertura de un 73% en Mis
 ***
 
 # Mantenimiento
+Tras realizar las correspondientes modificaciones al archivo `pom.xml` se han generado los siguientes reportes:<br><br>
 
+En el reporte denominado `PMD Results` nos indica que en la línea 43 del archivo `Fecha.java` existe el siguiente problema -> UselessParentheses: salta debido al uso excesivo de paréntesis en el método esBisiesto(Fecha date). <br>
+
+![image](https://user-images.githubusercontent.com/47080025/209018324-0c88c038-3cd2-4b67-90dc-b4c9c4120df7.png)
+
+
+## Plan de mantenimiento
+
+Analizando lo mostrado en `FindBugs Bug Detector Report` observamos que no existe ningún bug en nuestro código desarrollado. <br>
+
+![image](https://user-images.githubusercontent.com/47080025/209019575-3376d514-fe17-4b2a-b9e0-8201adc734de.png)
+
+A continuación procederemos a eliminar los paréntesis excesivos en el método esBisiesto(Fecha date) para que así no exista ningún reporte de Error.
+
+## Resultados
