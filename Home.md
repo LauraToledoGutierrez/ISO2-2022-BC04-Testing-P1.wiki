@@ -62,6 +62,9 @@ Analizando lo mostrado en `FindBugs Bug Detector Report` observamos que no exist
 
 ![image](https://user-images.githubusercontent.com/47080025/209019575-3376d514-fe17-4b2a-b9e0-8201adc734de.png)
 
-A continuación procederemos a eliminar los paréntesis excesivos en el método esBisiesto(Fecha date) para que así no exista ningún reporte de Error.
+A continuación procederemos a eliminar los paréntesis excesivos en el método esBisiesto(Fecha date) para que así no exista ningún reporte de error, además se añadirá la documentación en los distintos métodos como se nos recomienda en `Checkstyle Results`.
 
 ## Resultados
+
+Procederemos a crear una rama de mantenimiento donde se hará commit con las modificaciones recomendadas por los distintos reportes. Una vez comprobado que se han solucionado los fallos, haremos un pull request desde la rama `mantenimiento` hacía la rama `main`
+
